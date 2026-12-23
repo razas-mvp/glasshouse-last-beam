@@ -1,0 +1,21 @@
+{
+  "manifest": 1,
+  "version": "1.0.0",
+  "name": {
+    "en": "Last Beam"
+  },
+  "description": {
+    "en": "The last beam of daylight reaching down into black water, wandering slowly, with drifting flakes that catch the light. Goes with the Abyss launcher.",
+    "es": "El último rayo de luz del día desciende por el agua negra y vaga despacio, con copos a la deriva que atrapan la luz. A juego con el lanzador Abyss.",
+    "lt": "Paskutinis dienos šviesos spindulys lėtai klajoja juodame vandenyje, o jame sužimba plūduriuojančios dalelės. Dera prie „Abyss“ pradžios ekrano."
+  },
+  "author": "razas-mvp",
+  "license": "MIT",
+  "homepage": "https://github.com/razas-mvp/glasshouse-last-beam",
+  "requires": {
+    "webos": 4
+  },
+  "uses": [
+    "level"
+  ]
+}

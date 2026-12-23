@@ -1,0 +1,5 @@
+# Built zips: attached to GitHub releases, not kept in the repository.
+dist/
+.claude/
+.DS_Store
+__pycache__/
